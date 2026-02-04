@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/vk/hydrogen/build",
+  "command": "/usr/bin/c++   -g -std=gnu++20 -g -o CMakeFiles/hydro.dir/src/main.cpp.o -c /home/vk/hydrogen/src/main.cpp",
+  "file": "/home/vk/hydrogen/src/main.cpp",
+  "output": "CMakeFiles/hydro.dir/src/main.cpp.o"
+}
+]
